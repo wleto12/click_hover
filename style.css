@@ -1,0 +1,68 @@
+body {padding:30px;}
+
+#target {
+  background:#dfabba;
+  margin-bottom:15px;
+  height:200px;
+  padding:5px;
+}
+
+/* Page 4: full-screen tetris layout (scoped via body class) */
+body.page4-tetris {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #020617;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body.page4-tetris .tetris-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+body.page4-tetris .tetris-restart {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  cursor: pointer;
+  z-index: 20;
+}
+
+body.page4-tetris .tetris-restart:hover {
+  background: rgba(30, 64, 175, 0.95);
+}
+
+body.page4-tetris .tetris-grid {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  gap: 0;
+  background: #020617;
+}
+
+body.page4-tetris .tetris-cell {
+  background: linear-gradient(145deg, #020617, #020617);
+}
+
+body.page4-tetris .piece {
+  position: relative;
+}
+
+/* Solid colors (no highlight overlay) */
+body.page4-tetris .piece-i { background-color: #16a34a; }
+body.page4-tetris .piece-j { background-color: #0ea5e9; }
+body.page4-tetris .piece-l { background-color: #ea580c; }
+body.page4-tetris .piece-o { background-color: #eab308; }
+body.page4-tetris .piece-s { background-color: #10b981; }
+body.page4-tetris .piece-t { background-color: #7c3aed; }
+body.page4-tetris .piece-z { background-color: #ef4444; }
